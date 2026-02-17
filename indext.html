@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+    <style>
+    :root {
+        --emerald-primary: #10b981;
+        --emerald-dark-bg: #0f172a;
+        --emerald-card-bg: #1e293b;
+        --emerald-text-muted: #94a3b8;
+    }
+
+    [data-bs-theme="dark"] {
+        --bs-body-bg: var(--emerald-dark-bg);
+        --bs-body-color: #f1f5f9;
+        --bs-primary: var(--emerald-primary);
+        --bs-tertiary-bg: var(--emerald-card-bg); /* Color del Navbar */
+    }
+
+    /* Estilo para las secciones y tarjetas */
+    section {
+        padding: 60px 0;
+    }
+
+    .border.rounded {
+        background-color: rgba(30, 41, 59, 0.5); /* Fondo sutil para las tarjetas */
+        border-color: var(--emerald-card-bg) !important;
+        transition: all 0.3s ease;
+    }
+
+    .border.rounded:hover {
+        border-color: var(--emerald-primary) !important;
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Títulos con el color de acento */
+    h2, h4 {
+        color: var(--emerald-primary);
+    }
+
+    /* Arreglando el texto mini del inicio */
+    #inicio p.lead {
+        font-size: 1.1rem !important;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    /* Botón de cambio de modo con estilo */
+    #cambiar_modo {
+        border: 2px solid var(--emerald-primary);
+        background: transparent;
+        color: inherit;
+        padding: 8px 20px;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+        font-weight: bold;
+    }
+
+    #cambiar_modo:hover {
+        background-color: var(--emerald-primary);
+        color: white;
+    }
+
+    .navbar-brand {
+        font-weight: bold;
+        color: var(--emerald-primary) !important;
+    }
+
+    .nav-link.active {
+        color: var(--emerald-primary) !important;
+    }
+</style>
+
+<body>
+
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Curriculum Alain</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#formacion">Formación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experiencia">Experiencia Laboral</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    </nav>
+    <!--fin nav bar-->
+
+    <!--seccion inicio-->
+
+    <section id="inicio" class="text-center" style="margin-top: 75px;">
+        <div class="container">
+            <button id="cambiar_modo" class="mb-3"><img height="40px"
+                    src="https://cdn-icons-png.flaticon.com/128/8165/8165773.png" alt=""> Cambiar Modo
+                Oscuro/Claro</button>
+            <h1 class="fw-bold display-4" data-aos="zoom-in">Alain Ramirez Mego</h1>
+            <h2 class="lead" data-aos="fade-up" data-aos-delay="100">Desarrollador Web | Desarrollador Apps Moviles | Diseñador UX/UI</h2>
+            <p class="lead" data-aos="fade-up" data-aos-delay="300">Egresado en Derecho y actualmente cursando el
+                Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM). Mi formación dual me proporciona una
+                sólida base analítica y rigurosa en la elaboración precisa de documentación, habilidades cruciales que
+                ahora busco aplicar a la codificación y gestión de proyectos de software. Poseo grandes ansias de
+                aprender y aplicar mis conocimientos en el desarrollo de soluciones tecnológicas.</p>
+        </div>
+    </section>
+    <!--fin seccion inicio-->
+    <!--formacion-->
+    <section id="formacion">
+        <div class="container">
+            <h2 class="text-center mt-5" data-aos="fade-up">Formación</h2>
+            <div class="row justify-content-center">
+                <div class="col md-8">
+                    <div data-aos="fade-right" data-aos-delay="100" class="mb-4 p-4 border rounded">
+                        <h4>Grado Superior en Desarrollo de Aplicaciones Multiplataforma</h4>
+                        <p class="text-muted">Centro Formación Profesional XTART (2025-Actualidad)</p>
+                        <p>Cursando actualmente el Grado Superior en Desarrollo de Aplicaciones Multiplataforma en el Centro Formación Profesional XTART.</p>
+                    </div>
+                    <div data-aos="fade-left" data-aos-delay="500" class="mb-4 p-4 border rounded">
+                        <h4>Curso Especialización Big Data + IA</h4>
+                        <p class="text-muted">Centro Formación Profesional XTART (2026-Actualidad)</p>
+                        <p>Cursando actualmente el Curso Especialización Big Data + IA en el Centro Formación Profesional XTART.</p>
+                    </div>
+                    <div data-aos="fade-right" data-aos-delay="900" class="mb-4 p-4 border rounded">
+                        <h4>Egresado de la Carrera de Derecho</h4>
+                        <p class="text-muted">Universidad San Martin de Porres (2018-2023)</p>
+                        <p>Egresado de la carrera de Derecho con una sólida formación académica y habilidades analíticas desarrolladas durante los años de estudio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--fin formacion-->
+    <!--seccion experiencia laboral-->
+    <section id="experiencia">
+        <div class="container">
+            <h2 class="text-center mt-5" data-aos="fade-up">Experiencia Laboral</h2>
+            <div class="row justify-content-center">
+                <div class="col md-8">
+                    <div data-aos="fade-down-right" data-aos-delay="100" class="mb-4 p-4 border rounded">
+                        <h4>Constantiam - Consultora Legal Para Empresas</h4>
+                        <p class="text-muted">Febrero 2024 - Septiembre 2024</p>
+                        <p>Realización de labores de atención al cliente, asesoramiento legal a empresas, redacción de
+                            documentos legales (demandas y denuncias), asistencia en labores de campo (ingreso de
+                            demandas y denuncias en juzgados), actualizacion y manejo de datos en la nube, ingreso de
+                            denuncias y demandas en plataformas virtuales estatales.</p>
+                    </div>
+                    <div data-aos="fade-down-left" data-aos-delay="700" class="mb-4 p-4 border rounded">
+                        <h4>Comité de Responsabilidad Social Universitaria</h4>
+                        <p class="text-muted">Facultad de Derecho de la Universidad San Martin de Porres</p>
+                        <p>Apoyo en la recolección de información para la elaboración de reportes de sostenibilidad,
+                            recopilación de jurisprudencia constitucional en Desarrollo sostenible, análisis de casos
+                            constitucionales relacionados a materias de sostenibilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--fin seccion experiencia laboral-->
+
+    <!--seccion habilidades-->
+    <section id="habilidades">
+        <div class="container">
+            <h2 class="text-center mt-5" data-aos="fade-up">Habilidades</h2>
+            <div class="row justify-content-center">
+                <div class="col md-8">
+                    <div data-aos="flip-up" data-aos-delay="100" class="mb-4 p-4 border rounded">
+                        <h4>Manejo de Herramientas de Ofimática</h4>
+                        <p>Word, Excel, PowerPoint, Canva</p>
+                    </div>
+                    <div data-aos="flip-down" data-aos-delay="400" class="mb-4 p-4 border rounded">
+                        <h4>Conocimiento de Diferentes Lenguajes de Programación</h4>
+                        <p>HTML, CSS, JavaScript, Python</p>
+                    </div>
+                    <div data-aos="flip-down" data-aos-delay="700" class="mb-4 p-4 border rounded">
+                        <h4>Programación Multiplataforma</h4>
+                        <p>Desarrollo de aplicaciones para múltiples plataformas (Windows, macOS, Linux) y dispositivos
+                            móviles (Android, iOS).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--fin seccion habilidades-->
+    <!--seccion contacto-->
+    <section id="contacto">
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Contacto
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Información de contacto:</strong> 
+        <p>Puedes contactarme a través de mi correo electrónico alain.ramirez@estudiante.xtart.com o llamando al +34 634 370 018.</p>
+      </div>
+    </div>
+  </div>
+</div>
+    </section>
+    <!--fin seccion contacto-->
+    <!--footer-->
+    <footer>
+        <div class="text-center p-3 bg-dark text-light mt-5 py-2">
+            <p class="mb-0"> &copy; 2026 Copyright: Alain Ramirez - Curriculum Vitae Online. Todos los derechos
+                reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script>
+        // Source - https://stackoverflow.com/a/63087710
+        // Posted by Carol Skelly, modified by community. See post 'Timeline' for change history
+        // Retrieved 2026-02-17, License - CC BY-SA 4.0
+
+        document.getElementById('cambiar_modo').addEventListener('click', () => {
+            if (document.documentElement.getAttribute('data-bs-theme') == 'dark') {
+                document.documentElement.setAttribute('data-bs-theme', 'light')
+            }
+            else {
+                document.documentElement.setAttribute('data-bs-theme', 'dark')
+            }
+        })
+
+    </script>
+</body>
+
+</html>
